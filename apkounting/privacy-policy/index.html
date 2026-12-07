@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apkounting — Política de Privacidad</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 16px; color: #1a1a1a; line-height: 1.7; }
+        h1 { font-size: 1.6rem; }
+        h2 { font-size: 1.15rem; margin-top: 2rem; }
+        .updated { color: #666; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <h1>Apkounting — Política de Privacidad</h1>
+    <p class="updated">Última actualización: 5 de diciembre de 2026</p>
+
+    <p>Apkounting ("la aplicación"), operada por Devs (devs.pe), es un asistente para la gestión de las declaraciones del SIRE de SUNAT (Perú). Esta política describe qué información recopilamos, cómo la usamos y qué derechos tienes sobre ella.</p>
+
+    <h2>1. Información que recopilamos</h2>
+    <p><strong>Datos de cuenta.</strong> Correo electrónico y contraseña, gestionados por Amazon Cognito (AWS). La contraseña nunca es accesible para nosotros.</p>
+    <p><strong>Datos de empresa.</strong> RUC, razón social y datos del representante de las organizaciones que registres en la aplicación.</p>
+    <p><strong>Credenciales SUNAT.</strong> Usuario SOL, clave SOL y credenciales de API (client_id / client_secret) que proporciones. Se almacenan cifradas con AES-256-GCM en nuestros servidores y además cifradas en el almacenamiento seguro de tu dispositivo.</p>
+    <p><strong>Datos de suscripción.</strong> Estado del plan (gratuito o premium), gestionado a través de Google Play Billing cuando se adquiere desde Android.</p>
+
+    <h2>2. Información que NO recopilamos</h2>
+    <p>Los comprobantes, propuestas, archivos PDF/XML y demás documentos tributarios descargados desde SUNAT <strong>no se almacenan en nuestros servidores</strong>: transitan por nuestra API únicamente como intermediario con SUNAT y se guardan localmente en tu dispositivo.</p>
+    <p>No usamos analítica de terceros, no mostramos publicidad y no vendemos datos a nadie.</p>
+
+    <h2>3. Uso de la información</h2>
+    <ul>
+        <li>Autenticar tu cuenta y mantener tu sesión.</li>
+        <li>Sincronizar tus organizaciones entre dispositivos.</li>
+        <li>Consultar el SIRE de SUNAT en tu nombre usando las credenciales que registraste.</li>
+        <li>Gestionar el acceso a funciones premium según tu suscripción.</li>
+    </ul>
+
+    <h2>4. Proveedores de servicios</h2>
+    <ul>
+        <li><strong>Amazon Web Services</strong> — Cognito (autenticación) y alojamiento del API.</li>
+        <li><strong>Google Play</strong> — procesamiento de suscripciones (solo si compras en Android).</li>
+        <li><strong>SUNAT</strong> — consulta de declaraciones con tus propias credenciales, bajo tu control.</li>
+    </ul>
+    <p>No compartimos tu información con ningún otro tercero.</p>
+
+    <h2>5. Seguridad</h2>
+    <p>Las comunicaciones se realizan por HTTPS. Las credenciales SUNAT se almacenan cifradas con AES-256-GCM tanto en el servidor como en el almacenamiento seguro de tu dispositivo (Android Keystore, iOS Keychain o el llavero del sistema en escritorio).</p>
+
+    <h2>6. Eliminación de cuenta y datos</h2>
+    <p>Puedes eliminar tu cuenta en cualquier momento desde la propia aplicación: <strong>Perfil → Eliminar cuenta</strong>. Al hacerlo se eliminan de forma permanente tu cuenta, tus organizaciones registradas y las credenciales SUNAT asociadas, tanto en nuestros servidores como en tu dispositivo.</p>
+    <p>También puedes solicitar la baja escribiendo a <a href="mailto:contacto@devs.pe">contacto@devs.pe</a>.</p>
+
+    <h2>7. Menores de edad</h2>
+    <p>La aplicación está dirigida a profesionales y empresas. No está destinada a menores de 18 años.</p>
+
+    <h2>8. Cambios a esta política</h2>
+    <p>Publicaremos cualquier cambio en esta misma página, actualizando la fecha de "última actualización". Te recomendamos revisarla periódicamente.</p>
+
+    <h2>9. Contacto</h2>
+    <p>Devs — <a href="mailto:contacto@devs.pe">contacto@devs.pe</a> — <a href="https://devs.pe">devs.pe</a></p>
+</body>
+</html>
