@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apkounting — Privacy Policy</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 16px; color: #1a1a1a; line-height: 1.7; }
+        h1 { font-size: 1.6rem; }
+        h2 { font-size: 1.15rem; margin-top: 2rem; }
+        .updated { color: #666; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <h1>Apkounting — Privacy Policy</h1>
+    <p class="updated">Last updated: December 5, 2026</p>
+
+    <p>Apkounting ("the application"), operated by Devs (devs.pe), is an assistant for managing SUNAT's SIRE declarations (Peru). This policy describes what information we collect, how we use it, and what rights you have over it.</p>
+
+    <h2>1. Information we collect</h2>
+    <p><strong>Account data.</strong> Email address and password, managed by Amazon Cognito (AWS). Your password is never accessible to us.</p>
+    <p><strong>Company data.</strong> RUC (tax ID), legal business name, and representative details of the organizations you register in the application.</p>
+    <p><strong>SUNAT credentials.</strong> SOL username, SOL password, and API credentials (client_id / client_secret) that you provide. They are stored encrypted with AES-256-GCM on our servers and also encrypted in your device's secure storage.</p>
+    <p><strong>Subscription data.</strong> Plan status (free or premium), managed through Google Play Billing when purchased on Android.</p>
+
+    <h2>2. Information we do NOT collect</h2>
+    <p>Receipts, proposals, PDF/XML files, and other tax documents downloaded from SUNAT <strong>are not stored on our servers</strong>: they pass through our API only as an intermediary with SUNAT and are saved locally on your device.</p>
+    <p>We do not use third-party analytics, we do not show ads, and we do not sell data to anyone.</p>
+
+    <h2>3. Use of information</h2>
+    <ul>
+        <li>Authenticate your account and maintain your session.</li>
+        <li>Sync your organizations across devices.</li>
+        <li>Query SUNAT's SIRE on your behalf using the credentials you registered.</li>
+        <li>Manage access to premium features according to your subscription.</li>
+    </ul>
+
+    <h2>4. Service providers</h2>
+    <ul>
+        <li><strong>Amazon Web Services</strong> — Cognito (authentication) and API hosting.</li>
+        <li><strong>Google Play</strong> — subscription processing (only if you purchase on Android).</li>
+        <li><strong>SUNAT</strong> — declaration queries with your own credentials, under your control.</li>
+    </ul>
+    <p>We do not share your information with any other third party.</p>
+
+    <h2>5. Security</h2>
+    <p>All communications are made over HTTPS. SUNAT credentials are stored encrypted with AES-256-GCM both on the server and in your device's secure storage (Android Keystore, iOS Keychain, or the system keychain on desktop).</p>
+
+    <h2>6. Account and data deletion</h2>
+    <p>You can delete your account at any time from within the application: <strong>Profile → Delete account</strong>. Doing so permanently deletes your account, your registered organizations, and the associated SUNAT credentials, both on our servers and on your device.</p>
+    <p>You can also request deletion by writing to <a href="mailto:contacto@devs.pe">contacto@devs.pe</a>.</p>
+
+    <h2>7. Minors</h2>
+    <p>The application is aimed at professionals and businesses. It is not intended for anyone under 18 years of age.</p>
+
+    <h2>8. Changes to this policy</h2>
+    <p>We will post any changes on this same page, updating the "last updated" date. We recommend reviewing it periodically.</p>
+
+    <h2>9. Contact</h2>
+    <p>Devs — <a href="mailto:contacto@devs.pe">contacto@devs.pe</a> — <a href="https://devs.pe">devs.pe</a></p>
+</body>
+</html>
